@@ -2,57 +2,87 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bodycareplus.jp/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://bodycareplus.jp/symptoms/index.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bodycareplus.jp/symptoms/gaihanbosi.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bodycareplus.jp/symptoms/insole.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bodycareplus.jp/symptoms/keitsuisho.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bodycareplus.jp/symptoms/kubikori-nekoze.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bodycareplus.jp/symptoms/sorikoshi.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bodycareplus.jp/symptoms/zutsu-memai.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bodycareplus.jp/blog/index.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bodycareplus.jp/blog/okyu-no-kouka-benkyokai.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://bodycareplus.jp/blog/oosouji-gikkurigoshi-ni-ki-wo-tsukete.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://bodycareplus.jp/blog/bonenkai-futsukayoi-tsubo.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://bodycareplus.jp/blog/me-no-tsukare-to-zutsu-gamen.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://bodycareplus.jp/blog/hie-de-katamaru-kubi-to-kata-deskwork.html</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://bodycareplus.jp/blog/sekkai-chinchakusei-kenbanen-genin-hyouka-chiryou-houhou.html</loc>
