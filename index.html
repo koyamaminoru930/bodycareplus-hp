@@ -221,6 +221,9 @@
   }
   h1{font-size:clamp(26px,4vw,38px);margin:14px 0 8px;color:var(--primary-dark);letter-spacing:.02em;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:700;}
   .hero p.lead{font-size:15.5px;color:var(--ink-soft);max-width:56ch;margin:0 0 22px;}
+  .yearend-notice{margin-top:20px;max-width:560px;padding:14px 16px;border-radius:14px;background:#fff8e6;border:1px solid #e8c766;color:#5a4410;font-size:.92rem;line-height:1.7;}
+  .yearend-notice strong{display:block;font-size:1rem;margin-bottom:4px;}
+  .yearend-notice p{margin:0;}
   .status-card{
     background:linear-gradient(180deg,#ffffff 0%,#fbfdfb 100%);border:1px solid var(--line);border-radius:var(--radius);
     box-shadow:var(--shadow);padding:22px 24px;display:grid;gap:16px;max-width:520px;
@@ -603,6 +606,11 @@
         <a class="btn primary" href="https://beauty.hotpepper.jp/kr/slnH000779257/coupon/" target="_blank" rel="noopener">初回限定クーポンを見る</a>
         <a class="btn ghost" href="#access">アクセスを見る</a>
       </div>
+      <div class="yearend-notice" id="yearend-notice">
+        <strong>年末年始のお休み</strong>
+        <p>12月30日（水）〜1月3日（日）はお休みをいただきます。年内は12月29日（火）まで、新年は1月4日（月）から営業いたします。</p>
+        <p>お休み中に強い痛みでお困りの方は、お電話（090-8585-1091）でご相談ください（お正月料金となります）。</p>
+      </div>
     </div>
 
     <div class="status-card">
@@ -679,7 +687,7 @@
       <div class="profile-body">
         <h3>経歴・資格</h3>
         <ul class="profile-list">
-          <li>理学療法士(臨床19年目/2026年現在)・鍼灸師、いずれも国家資格</li>
+          <li>理学療法士(臨床20年目/2026年現在)・鍼灸師、いずれも国家資格</li>
           <li>整形外科領域を中心に、運動器疾患・慢性疼痛・身体機能の改善に長年従事</li>
           <li>超音波画像診断装置を用いた身体評価・運動器評価、オーダーメイドインソールの作製・評価</li>
           <li>アーティスティックスイミング日本代表やプロアスリートの競技復帰サポートなど、トップアスリートのケアにも携わる</li>
@@ -708,7 +716,7 @@
       <div class="staff-card">
         <div class="staff-avatar"><img src="assets/img/top-1d91bbb41a.webp" alt="MINORU（小山 稔）" loading="lazy" decoding="async"></div>
         <div class="name">MINORU（小山 稔）</div>
-        <div class="years">代表・臨床19年目</div>
+        <div class="years">代表・臨床20年目</div>
         <div class="tags"><span>理学療法士</span><span>鍼灸師</span><span>超音波評価</span><span>足部・歩行・インソール</span></div>
         <p>不調の根本原因を一緒に探します。理学療法士・鍼灸師の両資格を活かした評価と施術が専門です。</p>
       </div>
@@ -742,7 +750,7 @@
       <li><a href="symptoms/keitsuisho.html">下を向くと痛い、頸椎症・頸椎椎間板症などの首の不調</a></li>
       <li><a href="symptoms/zutsu-memai.html">後頭部の筋緊張からくる頭痛・めまい</a></li>
       <li><a href="symptoms/sorikoshi.html">反り腰・前かがみ姿勢による腰や背中の張り</a></li>
-      <li><a href="symptoms/gaihanbosi.html">外反母趾・巻き爪・モートン病など足のトラブル</a></li>
+      <li><a href="symptoms/gaihanbosi.html">外反母趾・モートン病など足のトラブル、巻き爪のご相談</a></li>
       <li><a href="symptoms/insole.html">歩き方や靴の合わなさが気になる方（オーダーメイドインソール）</a></li>
     </ul>
   </div>
@@ -759,7 +767,7 @@
     <div class="review-summary reveal">
       <div class="review-stars" role="img" aria-label="評価5.0（5点満点）">★★★★★</div>
       <div class="review-score">5.0<span class="review-scale">/5.0</span></div>
-      <p class="review-note">これまでにいただいた口コミは、すべて★5.0の評価をいただいています（2026年8月時点／Hot Pepper Beauty調べ）。</p>
+      <p class="review-note">これまでにいただいた口コミは、すべて★5.0の評価をいただいています（2026年12月時点／Hot Pepper Beauty調べ）。</p>
       <a class="btn ghost" href="https://beauty.hotpepper.jp/kr/slnH000779257/review/" target="_blank" rel="noopener">Hot Pepper Beautyの口コミをすべて見る</a>
     </div>
 
@@ -833,9 +841,9 @@
         </a>
       </li>
       <li class="blog-card">
-        <a href="blog/me-no-tsukare-to-zutsu-gamen.html">
-          <span class="blog-date">2026.11.26</span>
-          <p class="blog-title">目の疲れと頭痛｜画面を見続ける方へ</p>
+        <a href="blog/te-dewa-todokanai-shinbu-he-shinkyu.html">
+          <span class="blog-date">2026.12.08</span>
+          <p class="blog-title">手では届かない身体の深部へ。鍼灸アプローチ</p>
           <span class="blog-arrow">続きを読む →</span>
         </a>
       </li>
@@ -1116,6 +1124,17 @@
     dateEl.textContent = now.month + '月' + now.date + '日（' + WEEKDAY_JP[day] + '）' + pad(now.hour) + ':' + pad(now.minute);
 
     badge.classList.remove('open','soon','closed');
+
+    // 年末年始休業（2026/12/30〜2027/1/3）。お知らせは1/4以降は非表示
+    var ymd = now.year*10000 + now.month*100 + now.date;
+    var notice = document.getElementById('yearend-notice');
+    if(notice && ymd >= 20270104){ notice.style.display = 'none'; }
+    if(ymd >= 20261230 && ymd <= 20270103){
+      badge.classList.add('closed');
+      text.textContent = '年末年始休業中';
+      hint.textContent = '12/30〜1/3はお休みです。1月4日（月）19:00から営業いたします。強い痛みの方はお電話ください（お正月料金）。';
+      return;
+    }
 
     if(!todays){
       badge.classList.add('closed');
