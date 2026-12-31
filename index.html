@@ -259,6 +259,22 @@
   .btn.primary:hover{background:linear-gradient(155deg,var(--accent) 0%,#a97f3d 100%);}
   .btn.ghost{background:transparent;color:var(--primary-dark);border:1px solid var(--primary-dark);}
   .btn.ghost:hover{background:var(--primary-dark);color:#fff;}
+  .btn.line{background:#058040;color:#fff;box-shadow:0 8px 20px rgba(5,128,64,0.28);}
+  .btn.line:hover{background:#046b35;}
+
+  /* 公式LINE 友だち追加 */
+  .line-card{
+    display:flex;align-items:center;justify-content:space-between;gap:32px;
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:32px;box-shadow:var(--shadow);
+  }
+  .line-card p{margin:0 0 18px;font-size:14.5px;}
+  .line-qr{flex-shrink:0;text-align:center;font-size:12.5px;color:var(--ink-soft);}
+  .line-qr img{width:180px;height:180px;margin:0 auto 6px;background:#fff;}
+  @media (max-width:760px){
+    .line-card{flex-direction:column;align-items:stretch;gap:24px;padding:24px;}
+    .line-card .btn.line{display:flex;justify-content:center;}
+  }
 
   section{padding:56px 0;}
   .section-head{margin-bottom:30px;}
@@ -604,6 +620,7 @@
       <p class="lead">理学療法士・鍼灸師の国家資格を持つスタッフが、施術の最初から最後までマンツーマンで担当。他のお客様と顔を合わせることのない完全個室で、超音波を使って痛みの原因を可視化しながら、お一人おひとりとじっくり向き合います。</p>
       <div class="cta-row">
         <a class="btn primary" href="https://beauty.hotpepper.jp/kr/slnH000779257/coupon/" target="_blank" rel="noopener">初回限定クーポンを見る</a>
+        <a class="btn line" href="https://lin.ee/GY97p3U" target="_blank" rel="noopener">LINEで予約・相談</a>
         <a class="btn ghost" href="#access">アクセスを見る</a>
       </div>
       <div class="yearend-notice" id="yearend-notice">
@@ -919,6 +936,25 @@
   </div>
 </section>
 
+<section id="line">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">LINE</span>
+      <h2>公式LINEで予約・相談</h2>
+    </div>
+    <div class="line-card reveal">
+      <div>
+        <p>公式LINEを友だち追加すると、トーク画面からご予約やご相談のメッセージをお送りいただけます。<br>スマートフォンの方は下のボタンから、パソコンでご覧の方はQRコードをスマートフォンで読み取って追加してください。</p>
+        <a class="btn line" href="https://lin.ee/GY97p3U" target="_blank" rel="noopener">LINEで友だち追加する</a>
+      </div>
+      <div class="line-qr">
+        <img src="assets/img/top-1685935b5a.png" alt="公式LINE 友だち追加用QRコード" width="180" height="180" loading="lazy">
+        QRコードで友だち追加
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="faq" style="background:#e9f2ec;">
   <div class="wrap">
     <div class="section-head reveal">
@@ -1049,7 +1085,9 @@
     </div>
     <div class="footer-sns">
       <div class="footer-sns-item">
-        <img src="assets/img/top-1685935b5a.png" alt="LINE QRコード" loading="lazy">
+        <a href="https://lin.ee/GY97p3U" target="_blank" rel="noopener">
+          <img src="assets/img/top-1685935b5a.png" alt="LINE QRコード（友だち追加）" loading="lazy">
+        </a>
         <span>LINEで予約・相談</span>
       </div>
       <div class="footer-sns-item">
