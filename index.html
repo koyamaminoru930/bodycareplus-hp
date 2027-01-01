@@ -88,7 +88,7 @@
     {
       "@type": "Question",
       "name": "予約はどうすればいいですか？",
-      "acceptedAnswer": { "@type": "Answer", "text": "ご予約はHot Pepper Beautyより承っております。" }
+      "acceptedAnswer": { "@type": "Answer", "text": "ご予約はHot Pepper BeautyまたはLINEより承っております。" }
     },
     {
       "@type": "Question",
@@ -257,6 +257,14 @@
     color:#3a2c10;box-shadow:0 8px 20px rgba(150,113,50,0.30), inset 0 1px 0 rgba(255,255,255,0.45);
   }
   .btn.primary:hover{background:linear-gradient(155deg,var(--accent) 0%,#a97f3d 100%);}
+  .btn.line{background:#06C755;color:#fff;box-shadow:0 8px 20px rgba(6,199,85,0.28);}
+  .btn.line:hover{background:#05a647;}
+  .reserve-box{margin-top:24px;padding:20px 22px;border-radius:var(--radius);background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);}
+  .reserve-box h3{margin:0 0 12px;font-size:17px;color:var(--primary-dark);}
+  .reserve-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .reserve-row .btn{justify-content:center;padding:16px 14px;font-size:15.5px;}
+  .reserve-row small{display:block;font-size:12.5px;color:var(--ink-soft);margin-top:6px;text-align:center;}
+  @media (max-width:560px){.reserve-row{grid-template-columns:1fr;}}
   .btn.ghost{background:transparent;color:var(--primary-dark);border:1px solid var(--primary-dark);}
   .btn.ghost:hover{background:var(--primary-dark);color:#fff;}
 
@@ -587,7 +595,7 @@
       <a href="#access">アクセス</a>
     </nav>
     <div style="display:flex;align-items:center;gap:8px;">
-      <a class="nav-cta" href="https://beauty.hotpepper.jp/kr/slnH000779257/coupon/" target="_blank" rel="noopener">ご予約はこちら</a>
+      <a class="nav-cta" href="#reserve">ご予約はこちら</a>
       <button class="nav-toggle" id="nav-toggle" aria-label="メニューを開く" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -603,7 +611,8 @@
       <h1>御茶ノ水駅徒歩1分の鍼灸院<br>御茶ノ水鍼灸院（ボディケアプラス）</h1>
       <p class="lead">理学療法士・鍼灸師の国家資格を持つスタッフが、施術の最初から最後までマンツーマンで担当。他のお客様と顔を合わせることのない完全個室で、超音波を使って痛みの原因を可視化しながら、お一人おひとりとじっくり向き合います。</p>
       <div class="cta-row">
-        <a class="btn primary" href="https://beauty.hotpepper.jp/kr/slnH000779257/coupon/" target="_blank" rel="noopener">初回限定クーポンを見る</a>
+        <a class="btn primary" href="https://beauty.hotpepper.jp/kr/slnH000779257/coupon/" target="_blank" rel="noopener">ホットペッパーで予約はこちら</a>
+        <a class="btn line" href="https://liff.line.me/2011465426-30MqWbLD" target="_blank" rel="noopener">LINEで予約はこちら</a>
         <a class="btn ghost" href="#access">アクセスを見る</a>
       </div>
       <div class="yearend-notice" id="yearend-notice">
@@ -950,7 +959,7 @@
       </details>
       <details class="faq-item">
         <summary>予約はどうすればいいですか？</summary>
-        <p class="faq-a">ご予約はHot Pepper Beautyより承っております。ページ内の「ご予約はこちら」ボタンからお進みください。</p>
+        <p class="faq-a">ご予約はHot Pepper BeautyまたはLINEより承っております。ページ内の「ホットペッパーはこちら」「LINE予約はこちら」ボタンからお進みください。</p>
       </details>
       <details class="faq-item">
         <summary>予約のキャンセル・変更をしたい場合は？</summary>
@@ -991,10 +1000,19 @@
         </table>
       </div>
       <p class="hours-note">※日曜・祝日は定休日です。祝日は上記に加えてお休みとなる場合があります。</p>
-      <div class="cta-row" style="margin-top:20px;">
-        <a class="btn primary" href="https://beauty.hotpepper.jp/kr/slnH000779257/coupon/" target="_blank" rel="noopener">最新の空き状況を見る・予約する</a>
+      <div class="reserve-box" id="reserve">
+        <h3>ご予約方法（どちらからでもご予約いただけます）</h3>
+        <div class="reserve-row">
+          <div>
+            <a class="btn primary" style="width:100%;" href="https://beauty.hotpepper.jp/kr/slnH000779257/coupon/" target="_blank" rel="noopener">ホットペッパーはこちら</a>
+            <small>初回限定クーポン・口コミも見られます</small>
+          </div>
+          <div>
+            <a class="btn line" style="width:100%;" href="https://liff.line.me/2011465426-30MqWbLD" target="_blank" rel="noopener">LINE予約はこちら</a>
+            <small>LINEアプリで空き時間を選んでご予約いただけます</small>
+          </div>
+        </div>
       </div>
-      <p class="hours-note" style="margin-top:8px;">※リアルタイムの空き状況はHot Pepper Beautyの予約ページでご確認いただけます。</p>
     </div>
   </div>
 </section>
@@ -1013,7 +1031,7 @@
           <dt>院名</dt>
           <dd>御茶ノ水鍼灸院（ボディケアプラス）</dd>
           <dt>電話</dt>
-          <dd><a href="tel:090-8585-1091">090-8585-1091</a>（施術中は出られないことがあります。ご予約はHot Pepper Beautyが確実です）</dd>
+          <dd><a href="tel:090-8585-1091">090-8585-1091</a>（施術中は出られないことがあります。ご予約はHot Pepper BeautyかLINEが確実です）</dd>
           <dt>最寄り駅</dt>
           <dd>
             JR中央線・総武線「御茶ノ水駅」御茶ノ水橋口より徒歩1分<br>
@@ -1025,6 +1043,7 @@
           <dt>ご予約</dt>
           <dd>
             <a class="btn primary" style="margin-top:8px;" href="https://beauty.hotpepper.jp/kr/slnH000779257/" target="_blank" rel="noopener">Hot Pepper Beautyで予約</a><br>
+            <a class="btn line" style="margin-top:8px;" href="https://liff.line.me/2011465426-30MqWbLD" target="_blank" rel="noopener">LINEで予約</a><br>
             <a class="btn" style="margin-top:8px;" href="https://maps.google.com/?cid=8219081074833150671" target="_blank" rel="noopener">Googleマップで見る</a>
           </dd>
         </dl>
